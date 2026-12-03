@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fc">
+  <title>个人主页</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      color: #222a46;
+      background: #f6f7fc;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    main {
+      box-sizing: border-box;
+      display: grid;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: clamp(1rem, 5vw, 3.5rem);
+      background:
+        radial-gradient(ellipse at 18% 15%, #e8edff, transparent 60%),
+        radial-gradient(ellipse at 85% 82%, #e9dcfb, transparent 57%);
+    }
+
+    .panel {
+      display: grid;
+      place-items: center;
+      width: min(100%, 75rem);
+      margin-inline: auto;
+      box-sizing: border-box;
+      padding: 2rem;
+      border: 1px solid #ffffff;
+      border-radius: clamp(1.25rem, 3vw, 2.5rem);
+      background: rgb(255 255 255 / 54%);
+      box-shadow: 0 1.5rem 4rem rgb(57 55 103 / 9%);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 7vw, 5.5rem);
+      font-weight: 650;
+      letter-spacing: 0.06em;
+      line-height: 1.2;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="panel">
+      <h1>个人主页</h1>
+    </div>
+  </main>
+</body>
+</html>
